@@ -1,0 +1,5 @@
+numpy>=2.4
+matplotlib>=3.10
+scikit-learn>=1.9
+torch>=2.12
+tqdm>=4.67
